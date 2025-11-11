@@ -1,0 +1,85 @@
+body {
+    margin: 0px;
+    border-radius: 50px;
+    min-height: 100vh;
+
+}
+
+.first {
+    background: linear-gradient(rgb(141, 208, 232), #6cff75);
+    height: 100vh;
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 50px solid red;
+}
+
+.first:hover {
+    background-image: url("https://thumbs.dreamstime.com/b/d-cartoon-character-thinking-grey-hoodie-high-quality-photo-d-cartoon-character-thinking-grey-hoodie-336380253.jpg");
+    background-size: cover;
+    color: black;
+}
+
+.second {
+    margin: 0px;
+    height: 100vh;
+    background-color: whitesmoke;
+    color: black;
+    text-align: center;
+    border-bottom: 5px solid red;
+}
+
+.second h1 {
+    margin: 0;
+    background-color: whitesmoke;
+    color: red;
+    ;
+    text-decoration: underline;
+}
+
+.flex {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 5%;
+}
+
+.flex img {
+    width: 50%;
+    border-radius: 50%;
+}
+
+.box {
+    width: 80%;
+}
+
+.third {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    background: linear-gradient(#ffffff, #ff9422);
+}
+
+.card {
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid whitesmoke;
+    background: linear-gradient(#ffffff, #ff9422);
+    border-bottom: 5px solid orangered;
+    margin: 10px;
+    height: 60%;
+}
+.card img{
+    margin: auto;
+    border-radius: 180px;
+}
